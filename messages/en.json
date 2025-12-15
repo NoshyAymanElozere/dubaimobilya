@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Home",
+    "categories": "Categories",
+    "allProducts": "All Products",
+    "cart": "Cart",
+    "language": "Language"
+  },
+  "categories": {
+    "tv-units": "TV Units",
+    "corner-units": "Corner Units",
+    "book-sets": "Book Sets",
+    "dining-rooms": "Dining Rooms",
+    "bedrooms": "Bedrooms",
+    "wedding-packages": "Wedding Packages"
+  },
+  "home": {
+    "title": "Welcome to Our Store",
+    "subtitle": "Discover quality furniture for every room",
+    "shopNow": "Shop Now",
+    "featuredProducts": "Featured Products",
+    "exploreCategories": "Explore Categories",
+    "heroSlide1": {
+      "title": "Transform Your Space",
+      "subtitle": "Discover premium furniture that combines style with comfort",
+      "cta": "Shop Collection"
+    },
+    "heroSlide2": {
+      "title": "Modern Designs",
+      "subtitle": "Contemporary pieces for the modern home",
+      "cta": "Explore Now"
+    },
+    "heroSlide3": {
+      "title": "Quality Craftsmanship",
+      "subtitle": "Handcrafted furniture built to last",
+      "cta": "View Products"
+    }
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "price": "Price",
+    "description": "Description",
+    "specifications": "Specifications",
+    "dimensions": "Dimensions",
+    "material": "Material",
+    "color": "Color",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "continueShopping": "Continue Shopping",
+    "checkout": "Checkout",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "remove": "Remove",
+    "quantity": "Quantity",
+    "sendWhatsApp": "Order via WhatsApp"
+  },
+  "common": {
+    "viewDetails": "View Details",
+    "backToHome": "Back to Home",
+    "loading": "Loading...",
+    "error": "Something went wrong"
+  },
+  "hero": {
+    "slide1": {
+      "title": "Transform Your Space",
+      "subtitle": "Discover premium furniture that brings style and comfort to every room",
+      "cta": "Shop Now"
+    },
+    "slide2": {
+      "title": "Luxury Meets Comfort",
+      "subtitle": "Explore our exclusive collection of handcrafted furniture",
+      "cta": "Explore Categories"
+    },
+    "slide3": {
+      "title": "Dream Bedrooms Await",
+      "subtitle": "Create your perfect sanctuary with our elegant bedroom sets",
+      "cta": "View Bedrooms"
+    }
+  },
+  "footer": {
+    "description": "Your trusted destination for premium furniture. Quality, style, and comfort in every piece.",
+    "quickLinks": "Quick Links",
+    "categories": "Categories",
+    "contact": "Contact Us",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  }
+}

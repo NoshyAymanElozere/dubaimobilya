@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "categories": "Kategoriler",
+    "allProducts": "Tüm Ürünler",
+    "cart": "Sepet",
+    "language": "Dil"
+  },
+  "categories": {
+    "tv-units": "TV Üniteleri",
+    "corner-units": "Köşe Üniteleri",
+    "book-sets": "Kitap Setleri",
+    "dining-rooms": "Yemek Odaları",
+    "bedrooms": "Yatak Odaları",
+    "wedding-packages": "Düğün Paketleri"
+  },
+  "home": {
+    "title": "Mağazamıza Hoş Geldiniz",
+    "subtitle": "Her oda için kaliteli mobilya keşfedin",
+    "shopNow": "Şimdi Alışveriş Yap",
+    "featuredProducts": "Öne Çıkan Ürünler",
+    "exploreCategories": "Kategorileri Keşfet",
+    "heroSlide1": {
+      "title": "Mekanınızı Dönüştürün",
+      "subtitle": "Stil ve konforu birleştiren premium mobilyaları keşfedin",
+      "cta": "Koleksiyonu İncele"
+    },
+    "heroSlide2": {
+      "title": "Modern Tasarımlar",
+      "subtitle": "Modern ev için çağdaş parçalar",
+      "cta": "Şimdi Keşfet"
+    },
+    "heroSlide3": {
+      "title": "Kaliteli İşçilik",
+      "subtitle": "Uzun ömürlü el yapımı mobilyalar",
+      "cta": "Ürünleri Görüntüle"
+    }
+  },
+  "product": {
+    "addToCart": "Sepete Ekle",
+    "price": "Fiyat",
+    "description": "Açıklama",
+    "specifications": "Özellikler",
+    "dimensions": "Boyutlar",
+    "material": "Malzeme",
+    "color": "Renk",
+    "inStock": "Stokta Var",
+    "outOfStock": "Stokta Yok"
+  },
+  "cart": {
+    "title": "Alışveriş Sepeti",
+    "empty": "Sepetiniz boş",
+    "continueShopping": "Alışverişe Devam Et",
+    "checkout": "Ödeme",
+    "subtotal": "Ara Toplam",
+    "total": "Toplam",
+    "remove": "Kaldır",
+    "quantity": "Miktar",
+    "sendWhatsApp": "WhatsApp ile Sipariş Ver"
+  },
+  "common": {
+    "viewDetails": "Detayları Görüntüle",
+    "backToHome": "Ana Sayfaya Dön",
+    "loading": "Yükleniyor...",
+    "error": "Bir şeyler ters gitti"
+  },
+  "hero": {
+    "slide1": {
+      "title": "Mekanınızı Dönüştürün",
+      "subtitle": "Her odaya stil ve konfor getiren premium mobilyaları keşfedin",
+      "cta": "Şimdi Alışveriş Yap"
+    },
+    "slide2": {
+      "title": "Lüks Konforla Buluşuyor",
+      "subtitle": "El yapımı mobilyalardan oluşan özel koleksiyonumuzu keşfedin",
+      "cta": "Kategorileri Keşfet"
+    },
+    "slide3": {
+      "title": "Hayalinizdeki Yatak Odaları Sizi Bekliyor",
+      "subtitle": "Zarif yatak odası takımlarımızla mükemmel sığınağınızı yaratın",
+      "cta": "Yatak Odalarını Gör"
+    }
+  },
+  "footer": {
+    "description": "Premium mobilya için güvenilir hedefiniz. Her parçada kalite, stil ve konfor.",
+    "quickLinks": "Hızlı Bağlantılar",
+    "categories": "Kategoriler",
+    "contact": "Bize Ulaşın",
+    "rights": "Tüm hakları saklıdır.",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Şartlar ve Koşullar"
+  }
+}
